@@ -21,7 +21,7 @@ Our mission is to build reliable, high-performance software that provides a good
 ## 🤝 What We Build
 
 - **Paperbull(Simulation)**  
-  A simulated trading app for equities, commodities, and other assets, with dual-mode trading support.
+  A simulated trading app for equities, commodities, and other assets, with duel-mode trading support.
 
 ---
 
